@@ -1,408 +1,819 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Parth Mistry — Software Consultant</title>
-  <meta name="description" content="Parth Mistry — Software Consultant at Coherent. 13+ years building enterprise .NET platforms, Excel-to-API calculation engines, and AI-assisted engineering workflows." />
-  <meta property="og:title" content="Parth Mistry — Software Consultant" />
-  <meta property="og:description" content="13+ years building enterprise .NET platforms, Excel-to-API calculation engines, and AI-assisted engineering workflows." />
+  <script>
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js');
+    (function () {
+      try {
+        var saved = localStorage.getItem('pm-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    })();
+  </script>
+
+  <title>Parth Mistry – Senior Software Engineer &amp; AI Engineering</title>
+  <meta name="description" content="Parth Mistry — Senior Software Engineer and Enterprise Architect in Ahmedabad. 13+ years building enterprise SaaS, .NET platforms, AI products and agentic engineering workflows." />
+  <meta name="author" content="Parth Mistry" />
+  <link rel="canonical" href="https://pmist.github.io/" />
+  <meta name="theme-color" content="#f7f6f1" />
+
+  <!-- Open Graph / social -->
   <meta property="og:type" content="profile" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2b3d'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='700' fill='%23f5f3ee' text-anchor='middle'%3EPM%3C/text%3E%3C/svg%3E" />
-  <style>
-    :root {
-      --ink: #172026;
-      --muted: #5a6871;
-      --line: #dfe4e6;
-      --paper: #fbfaf7;
-      --card: #ffffff;
-      --accent: #0f4c5c;
-      --accent-soft: #e8f0f1;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 15.5px;
-      line-height: 1.62;
-      -webkit-font-smoothing: antialiased;
-    }
-    .page { max-width: 900px; margin: 0 auto; padding: 56px 28px 72px; }
-    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(15,76,92,.3); }
-    a:hover { border-bottom-color: var(--accent); }
+  <meta property="og:site_name" content="Parth Mistry — Portfolio" />
+  <meta property="og:title" content="Parth Mistry – Senior Software Engineer &amp; AI Engineering" />
+  <meta property="og:description" content="13+ years building enterprise SaaS, .NET platforms, AI products and agentic engineering workflows." />
+  <meta property="og:url" content="https://pmist.github.io/" />
+  <meta property="og:image" content="https://pmist.github.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Parth Mistry — Senior Software Engineer, Enterprise Architect, AI & Agentic Engineering" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Parth Mistry – Senior Software Engineer &amp; AI Engineering" />
+  <meta name="twitter:description" content="13+ years building enterprise SaaS, .NET platforms, AI products and agentic engineering workflows." />
+  <meta name="twitter:image" content="https://pmist.github.io/og-image.png" />
 
-    /* Header */
-    header.hero { border-bottom: 2px solid var(--ink); padding-bottom: 26px; margin-bottom: 34px; }
-    .eyebrow { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 10px; }
-    h1 { font-size: clamp(34px, 5.5vw, 50px); line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 8px; font-weight: 800; }
-    .role { font-size: 19px; font-weight: 600; color: var(--ink); margin: 0 0 12px; }
-    .contact { display: flex; flex-wrap: wrap; gap: 8px 16px; color: var(--muted); font-size: 14.5px; margin: 0; padding: 0; list-style: none; }
-    .contact li { display: flex; align-items: center; gap: 6px; }
-    .contact svg { width: 15px; height: 15px; flex: none; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311181c'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='700' fill='%23f7f6f1' text-anchor='middle'%3EP%3Ctspan fill='%235fd4c2'%3EM%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
 
-    /* Sections */
-    section { margin-bottom: 36px; }
-    h2 {
-      font-size: 13px; letter-spacing: .15em; text-transform: uppercase; color: var(--accent);
-      margin: 0 0 16px; padding-bottom: 7px; border-bottom: 1px solid var(--line); font-weight: 800;
-    }
-    p { margin: 0 0 12px; }
-    .summary { font-size: 16px; }
-    .summary strong { font-weight: 650; }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 
-    /* Experience */
-    .job { position: relative; padding-left: 22px; margin-bottom: 30px; }
-    .job::before { content: ""; position: absolute; left: 0; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
-    .job::after { content: ""; position: absolute; left: 3.5px; top: 19px; bottom: -18px; width: 1px; background: var(--line); }
-    .job:last-child::after { display: none; }
-    .job-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; margin-bottom: 2px; }
-    h3 { font-size: 18px; margin: 0; letter-spacing: -0.01em; font-weight: 750; }
-    .dates { font-size: 13.5px; color: var(--muted); white-space: nowrap; font-weight: 600; }
-    .role-line { color: var(--accent); font-weight: 650; font-size: 14.5px; margin: 0 0 12px; }
-    .project { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 10px; margin: 12px 0 14px; }
-    .project h4 { margin: 0 0 4px; font-size: 15.5px; font-weight: 750; }
-    .project .sub { color: var(--muted); font-size: 13.5px; margin: 0 0 10px; }
-    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0 4px; }
-    .project-grid .project { position: relative; display: flex; flex-direction: column; margin: 0; padding: 14px 16px 13px; transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
-    .project-grid .project::before { content: attr(data-index); position: absolute; top: 14px; right: 15px; font-size: 11px; font-weight: 800; letter-spacing: .08em; color: #c3d0d4; }
-    .project-grid .project:hover { border-color: rgba(15,76,92,.4); box-shadow: 0 8px 20px -14px rgba(15,76,92,.55); transform: translateY(-2px); }
-    .project-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 0 0 6px; padding-right: 28px; }
-    .project-top h4 { margin: 0; line-height: 1.3; }
-    .project-top .tag { margin-left: 0; }
-    .project-grid .project p { color: var(--muted); font-size: 13.5px; margin: 0 0 11px; }
-    .tech-chips { display: flex; flex-wrap: wrap; gap: 5px; list-style: none; padding: 0; margin: auto 0 0; }
-    .tech-chips li { font-size: 11px; font-weight: 600; color: var(--ink); background: #f1f4f4; border: 1px solid var(--line); border-radius: 5px; padding: 2px 6px; margin: 0; line-height: 1.45; }
-    @media (prefers-reduced-motion: reduce) {
-      .project-grid .project { transition: none; }
-      .project-grid .project:hover { transform: none; }
-    }
-    ul { margin: 0 0 10px; padding-left: 19px; }
-    li { margin-bottom: 6px; }
-    li::marker { color: var(--accent); }
-    .tag { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; background: var(--accent-soft); color: var(--accent); padding: 2px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
-    .mini-label { font-weight: 700; color: var(--ink); }
-    .stack { font-size: 13.5px; color: var(--muted); }
-    .stack strong { color: var(--ink); }
-
-    /* AI section */
-    .ai-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-    .ai-list li { position: relative; padding-left: 18px; margin: 0; }
-    .ai-list li::before { content: ""; position: absolute; left: 0; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
-
-    /* Skills */
-    .skills { display: grid; grid-template-columns: 180px 1fr; gap: 0; border-top: 1px solid var(--line); }
-    .skills dt, .skills dd { padding: 9px 0; border-bottom: 1px solid var(--line); margin: 0; }
-    .skills dt { font-weight: 700; font-size: 13.5px; color: var(--ink); padding-right: 16px; }
-    .skills dd { color: var(--muted); font-size: 14px; }
-
-    /* Education */
-    .edu { display: grid; gap: 10px; }
-    .edu-item { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; }
-    .edu-item strong { font-weight: 700; }
-    .edu-item span { color: var(--muted); font-size: 14px; }
-
-    /* Achievements */
-    .checks { list-style: none; padding: 0; margin: 0; }
-    .checks li { position: relative; padding-left: 22px; margin-bottom: 7px; }
-    .checks li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 800; }
-
-    footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
-    .print-btn {
-      font: inherit; font-size: 13px; font-weight: 650; color: var(--accent); background: var(--accent-soft);
-      border: 1px solid rgba(15,76,92,.2); border-radius: 7px; padding: 5px 12px; cursor: pointer;
-    }
-    .print-btn:hover { background: #dce9eb; }
-
-    @media (max-width: 640px) {
-      .page { padding: 36px 18px 56px; }
-      body { font-size: 15px; }
-      .skills { grid-template-columns: 1fr; }
-      .skills dt { padding-bottom: 0; border-bottom: 0; }
-      .skills dd { padding-top: 2px; }
-      .job { padding-left: 18px; }
-      .project { padding: 14px 14px 8px; }
-      .project-grid { grid-template-columns: 1fr; }
-      .tag { display: inline-block; margin: 4px 6px 0 0; }
-      .project-top .tag { margin-top: 0; }
-    }
-    @media print {
-      body { background: #fff; font-size: 10.5pt; line-height: 1.45; color: #000; }
-      .page { max-width: none; padding: 0; }
-      a { color: inherit; border-bottom: 0; }
-      .print-btn { display: none; }
-      .project { break-inside: avoid; border-color: #ccc; padding: 10px 12px 6px; }
-      .project-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
-      .project-grid .project { padding: 9px 10px 8px; }
-      .project-grid .project:hover { transform: none; box-shadow: none; }
-      .project-grid .project p { font-size: 9.5pt; margin-bottom: 7px; }
-      .tech-chips li { font-size: 8pt; padding: 1px 4px; background: transparent; }
-      .job { break-inside: avoid; margin-bottom: 18px; }
-      section { margin-bottom: 20px; }
-      h2 { margin-bottom: 10px; }
-      header.hero { padding-bottom: 14px; margin-bottom: 20px; }
-      .job::after { display: none; }
-      footer { display: none; }
-      @page { margin: 14mm; }
-    }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Parth Mistry",
+    "url": "https://pmist.github.io/",
+    "jobTitle": "Senior Software Engineer",
+    "description": "Senior Software Engineer and Enterprise Architect with 13+ years of experience building enterprise SaaS, .NET platforms, AI products and agentic engineering workflows.",
+    "email": "mailto:parthjmistry@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressCountry": "IN" },
+    "sameAs": ["https://bit.ly/PMistryLN", "https://github.com/pmist"],
+    "knowsAbout": [
+      "Enterprise Software Architecture", "Enterprise SaaS", "ASP.NET Core", ".NET", "C#",
+      "React", "TypeScript", "PostgreSQL", "SQL Server", "Redis", "Kubernetes", "AWS",
+      "AI Engineering", "Agentic Development", "Multi-Agent Systems", "MCP", "Claude Code"
+    ]
+  }
+  </script>
 </head>
 <body>
-<div class="page">
-  <header class="hero">
-    <p class="eyebrow">Resume</p>
-    <h1>Parth Mistry</h1>
-    <p class="role">Software Consultant · Coherent</p>
-    <ul class="contact">
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
-        <a href="mailto:parthjmistry@gmail.com">parthjmistry@gmail.com</a>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
-        <a href="tel:+919722036003">+91 97220 36003</a>, <a href="tel:+919723194044">+91 97231 94044</a>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3"/></svg>
-        <a href="https://bit.ly/PMistryLN" target="_blank" rel="noopener">bit.ly/PMistryLN</a>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        Ahmedabad, India
-      </li>
-    </ul>
-  </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
 
-  <section aria-labelledby="summary">
-    <h2 id="summary">Summary</h2>
-    <p class="summary">
-      Software Consultant with <strong>13+ years of experience</strong> designing, building, and scaling enterprise .NET applications across fintech, contract lifecycle management (CLM), insurance, healthcare, and internet marketing domains. Currently at <strong>Coherent</strong>, working on <strong>Coherent IQ</strong> — an enterprise workflow and controls platform for financial services — and the <strong>Coherent Spark Engine</strong>, which turns Excel workbooks into versioned services exposed as REST APIs.
-    </p>
-    <p class="summary">
-      Deep hands-on expertise in .NET 10 / C#, ASP.NET Core, EF Core, PostgreSQL, SQL Server, Redis, React, TypeScript, and cloud-native delivery on AWS with Kubernetes. Experienced in AI-assisted and agentic engineering: builds and operates multi-agent delivery pipelines (Claude Code subagents and orchestration) spanning requirements analysis, planning, implementation, code/security review, testing, and QA handoff. Hands-on with ChatGPT, Claude (including Claude Code), Cursor, and Devin since the early days of ChatGPT.
-    </p>
-  </section>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" data-header>
+    <div class="wrap nav">
+      <a class="brand" href="#main" aria-label="Parth Mistry — home">
+        <span class="brand-mark" aria-hidden="true">P<span>M</span></span>
+        <span>Parth Mistry <span class="brand-sub">/ Engineering Portfolio</span></span>
+      </a>
 
-  <section aria-labelledby="experience">
-    <h2 id="experience">Experience</h2>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>Coherent</h3>
-        <span class="dates">Nov 2019 – Present</span>
-      </div>
-      <p class="role-line">Software Consultant</p>
-
-      <div class="project">
-        <h4>Coherent IQ — Enterprise Workflow &amp; Controls Platform</h4>
-        <ul>
-          <li>Enterprise workflow and controls platform for financial services, running process orchestration, approval chains, attestations, and audit trails across multiple tenants, integrated with the Coherent Spark calculation engine that turns Excel models into APIs.</li>
-          <li>Works across a .NET 10 backend (EF Core, PostgreSQL, Redis, per-tenant role-based access control) and React/TypeScript front ends (Vite, Redux Toolkit, Zustand, Tailwind), with Keycloak login, a shared TypeScript SDK, and an Excel add-in built on Office.js with custom Excel functions.</li>
-          <li>Delivers on Kubernetes on AWS, deployed with Flux.</li>
-          <li><span class="mini-label">AI product highlights:</span> worked on the <strong>Coherent Assistant (“coherent-copilot”)</strong>, an AI assistant inside Excel that connects spreadsheets to platform workflows; contributing to the design of a tenant-scoped <strong>MCP gateway for AI agents</strong> so agents can safely trigger platform actions.</li>
-          <li><span class="mini-label">AI-driven engineering:</span> delivery runs through a <strong>Claude Code pipeline of specialised subagents</strong> covering Jira ticket analysis, requirements, planning, implementation, multi-angle code and security review, testing, and QA handoff — reducing the time from ticket to pull request.</li>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#build">What I Build</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#ai">AI &amp; Agents</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
+      </nav>
 
-      <div class="project">
-        <h4>Coherent Spark Engine — Excel-to-Service Calculation Engine</h4>
-        <ul>
-          <li>Turns Excel workbooks into versioned services that run through REST APIs.</li>
-          <li><span class="mini-label">Tech stack:</span> C# / .NET 10, ASP.NET Core Web API, EF Core (SQL Server / PostgreSQL), Redis cache, Keycloak/JWT authentication, FlexCel and OpenXML for Excel file handling, and NLog, Elastic APM, and OpenTelemetry for logging and monitoring.</li>
-          <li><span class="mini-label">Architecture:</span> layered solution — Client API → Manager → Repository/Storage — with pluggable execution processors (JsSheet, ScriptService, Template, Type3) plus background and testbed jobs.</li>
-          <li><span class="mini-label">Core features:</span> Excel upload and validation, single and batch service execution, versioning and releases, execution history and logs, import/export, and generated OpenAPI documentation.</li>
-          <li><span class="mini-label">Supporting features:</span> testbeds (test case generation, runs, result comparison, Excel downloads), file and folder management with permissions, JSONata transforms, PDF/document generation, and usage analytics.</li>
-          <li><span class="mini-label">Delivery:</span> Docker image (Red Hat UBI 9) built with GitHub Actions including Trivy and Sonar scans, pushed to AWS ECR, and deployed to Kubernetes via Helm. Tests use MSTest, xUnit, and Moq.</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>Apttus Software Pvt. Ltd.</h3>
-        <span class="dates">Oct 2017 – Nov 2019</span>
-      </div>
-      <p class="role-line">Software Engineer</p>
-      <div class="project">
-        <h4>Contract Life Cycle Management (CLM)</h4>
-        <p class="sub">Cloud-based CLM product for mid-office teams supporting document generation, collaborative review, e-signature, clause obligation and risk profiling, and intelligent document import using KIRA, built on the Apttus Intelligent Cloud.</p>
-        <ul>
-          <li>Worked as an individual contributor backend developer, owning analysis, development, and unit testing of assigned user stories and participating in Agile ceremonies with a remote team.</li>
-          <li class="stack"><strong>Stack:</strong> ASP.NET Core, C#, Azure, Docker, Kubernetes, microservices, SQL Server, Web API, Dapper.NET, Entity Framework, Jenkins, and third-party integrations.</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>Capgemini Technology Services India Ltd.</h3>
-        <span class="dates">Apr 2016 – Oct 2017</span>
-      </div>
-      <p class="role-line">Senior Software Engineer</p>
-      <div class="project">
-        <h4>Cell Processing Application</h4>
-        <p class="sub">Protocol builder for a cell-washing device, generating machine commands and programmable instruction XML files from user-defined configurations, with conditional state transitions, device environment setup, and data communication.</p>
-        <ul>
-          <li>Developed new functionality as an ASP.NET developer in an Agile team; handled impact analysis, unit testing, and documentation of user stories.</li>
-          <li class="stack"><strong>Stack:</strong> ASP.NET, C#, AngularJS, SQL Server 2012, MVC, Bootstrap, Web API, WCF, Entity Framework, Enterprise Library, Kendo UI, Sass.</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>Milestone Internet Marketing Pvt. Ltd.</h3>
-        <span class="dates">Aug 2015 – Mar 2016</span>
-      </div>
-      <p class="role-line">Software Engineer</p>
-      <div class="project">
-        <h4>Unalytix <span class="tag">Nov 2015 – Mar 2016</span></h4>
-        <p class="sub">Web-based analytics tool for aggregated analysis of clients’ digital activities and web presence across social media and online advertising; extracted and aggregated data from multiple APIs for reporting.</p>
-        <p class="stack"><strong>Stack:</strong> ASP.NET, C#, AngularJS, SQL Server 2012, MVC, Bootstrap, Web API, Dapper.NET, SSO.</p>
-      </div>
-      <div class="project">
-        <h4>Hub <span class="tag">Aug 2015 – Nov 2015</span></h4>
-        <p class="sub">SSO application providing authentication for all company products for internal and external users; contributed to the AngularJS-based UI.</p>
-        <p class="stack"><strong>Stack:</strong> ASP.NET, C#, AngularJS, SQL Server 2012, MVC, Bootstrap, Web API, Dapper.NET, SSO, OneLogin.</p>
-      </div>
-    </article>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>Synoverge Technologies Pvt. Ltd.</h3>
-        <span class="dates">Apr 2013 – Jul 2015</span>
-      </div>
-      <p class="role-line">Software Engineer · Ahmedabad</p>
-      <div class="project-grid">
-        <div class="project" data-index="01">
-          <div class="project-top">
-            <h4>FactorPrep</h4>
-            <span class="tag">Jan – Jul 2015</span>
-          </div>
-          <p>Web-based athlete exercise and assessment program with day-to-day physical and assessment tracking, session scheduling, and team and athlete management. Improved application performance and guided remote team members on efficient coding.</p>
-          <ul class="tech-chips" aria-label="Tech stack">
-            <li>ASP.NET</li><li>C#</li><li>jQuery</li><li>SQL Server 2008</li><li>Bootstrap</li><li>WCF</li><li>Enterprise Library</li>
-          </ul>
-        </div>
-
-        <div class="project" data-index="02">
-          <div class="project-top">
-            <h4>iForms</h4>
-            <span class="tag">Sep 2014 – Jan 2015</span>
-          </div>
-          <p>Cloud-based form builder to create, preview, publish, and share drag-and-drop forms without coding, with template support for faster form creation.</p>
-          <ul class="tech-chips" aria-label="Tech stack">
-            <li>ASP.NET</li><li>C#</li><li>MVC</li><li>jQuery</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>Bootstrap</li><li>WCF</li><li>Azure</li>
-          </ul>
-        </div>
-
-        <div class="project" data-index="03">
-          <div class="project-top">
-            <h4>Sample Architecture</h4>
-            <span class="tag">Jun – Sep 2014</span>
-          </div>
-          <p>Reusable base architecture with a pluggable component library — Windows Task Scheduler, OpenXML Excel reader/writer, caching, authentication/authorization, exception handling, and localization.</p>
-          <ul class="tech-chips" aria-label="Tech stack">
-            <li>ASP.NET</li><li>C#</li><li>MVC 4</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>WCF</li><li>AppFabric Cache</li>
-          </ul>
-        </div>
-
-        <div class="project" data-index="04">
-          <div class="project-top">
-            <h4>OSE – One Service Estimator</h4>
-            <span class="tag">Apr – May 2014</span>
-          </div>
-          <p>Estimation tool for the resource and effort required to upgrade legacy systems to new technologies, with an Excel Task Pane application and a modular WCF/Web API architecture with caching.</p>
-          <ul class="tech-chips" aria-label="Tech stack">
-            <li>ASP.NET</li><li>C#</li><li>MVC 4</li><li>Knockout.js</li><li>SQL Server 2008</li><li>SSRS</li><li>Web API</li><li>WCF</li><li>Entity Framework</li><li>AutoMapper</li><li>MEF</li>
-          </ul>
-        </div>
-
-        <div class="project" data-index="05">
-          <div class="project-top">
-            <h4>ELEAP – Extended Lean Energy Acceleration Platform</h4>
-            <span class="tag">Feb – Apr 2014</span>
-          </div>
-          <p>Energy-consumption analytics tool with Excel uploads, user-defined requests, dynamic reports, Highcharts dashboards, and Google Maps visualisations.</p>
-          <ul class="tech-chips" aria-label="Tech stack">
-            <li>ASP.NET</li><li>C#</li><li>MVC 4</li><li>jQuery</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>Bootstrap</li><li>WCF</li><li>Highcharts</li><li>Google Maps API</li>
-          </ul>
-        </div>
-
-        <div class="project" data-index="06">
-          <div class="project-top">
-            <h4>PSC Assistant – Professional Service Contract Assistant</h4>
-            <span class="tag">Apr 2013 – Jan 2014</span>
-          </div>
-          <p>Financial application for estimating the resources and effort on service-oriented contracts, integrated with Salesforce CRM, with multi-language support, country-specific workflows, and highly customised reports.</p>
-          <ul class="tech-chips" aria-label="Tech stack">
-            <li>ASP.NET 4.5</li><li>C#</li><li>MVC 4</li><li>jQuery</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>Bootstrap</li><li>WCF</li><li>Salesforce</li>
-          </ul>
-        </div>
-      </div>
-    </article>
-  </section>
-
-  <section aria-labelledby="ai">
-    <h2 id="ai">AI Experience</h2>
-    <ul class="ai-list">
-      <li><strong>Multi-agent delivery orchestration (Claude):</strong> built a multi-agent orchestration setup used across multiple repositories, with role-specialised agents for requirements, planning, backend/frontend implementation, code review, testing, documentation, and DevOps. Includes gated phases, checkpoints, retry limits, feature queues, and progress tracking.</li>
-      <li><strong>Agentic SDLC workflow (“SaaS Factory”):</strong> designed a 21-step AI-agent workflow index covering discovery and requirements, UI/UX design, technical planning, test generation, backend/frontend execution, review, security/database/performance/UX audits, remediation, regression, documentation, and release readiness — with explicit gates, severity rules, and evidence requirements.</li>
-      <li><strong>Prompt engineering for engineering quality:</strong> authored a reusable prompt library for staff-level .NET backend and React/Next.js frontend code reviews, UI/UX audits, data-validation checklists, and design-quality standards.</li>
-      <li><strong>AI product design (warehouse operations):</strong> authored an AI feature roadmap for a warehouse management platform, covering pick-route optimisation, pick-exception intelligence, smart slotting, cycle-count targeting, inventory “truth score”, replenishment recommendations, oversell risk guard, natural-language operational queries, embedded AI summaries, and generative listing assistance.</li>
-      <li><strong>AI tooling:</strong> hands-on experience with ChatGPT, Claude, Claude Code subagent pipelines, Cursor, Devin, and MCP-based agent integrations.</li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="skills">
-    <h2 id="skills">Technical Skills</h2>
-    <dl class="skills">
-      <dt>Languages</dt><dd>C#, TypeScript, JavaScript, SQL, HTML, JSON, XML</dd>
-      <dt>Backend</dt><dd>.NET 10, ASP.NET Core, Web API, MVC, WCF, EF Core, Dapper.NET, microservices</dd>
-      <dt>Frontend</dt><dd>React, TypeScript, Vite, Redux Toolkit, Zustand, Tailwind, Angular, AngularJS, jQuery, Bootstrap</dd>
-      <dt>Data &amp; Cache</dt><dd>PostgreSQL, SQL Server, MySQL, Redis</dd>
-      <dt>Excel &amp; Documents</dt><dd>Office.js add-ins, custom Excel functions, FlexCel, OpenXML, JSONata, PDF/document generation, Crystal Reports</dd>
-      <dt>Auth &amp; Identity</dt><dd>Keycloak, JWT, SSO, multi-tenant role-based access control</dd>
-      <dt>Cloud &amp; DevOps</dt><dd>AWS (ECR), Azure, Kubernetes, Docker, Helm, Flux, GitHub Actions, Jenkins, SonarQube, Trivy</dd>
-      <dt>Observability</dt><dd>NLog, Elastic APM, OpenTelemetry</dd>
-      <dt>Testing</dt><dd>MSTest, xUnit, Moq</dd>
-      <dt>AI &amp; Agents</dt><dd>Coherent Assistant (“coherent-copilot”), MCP gateway design, Claude Code subagent pipelines, Claude multi-agent orchestration, prompt engineering for code review and UI/UX audits</dd>
-      <dt>Version Control</dt><dd>Git, TFS</dd>
-    </dl>
-  </section>
-
-  <section aria-labelledby="education">
-    <h2 id="education">Education</h2>
-    <div class="edu">
-      <div class="edu-item">
-        <div><strong>M.Sc. IT</strong> — K S School of Business Management, Gujarat University, Ahmedabad</div>
-        <span>March 2013 · 66.78%</span>
-      </div>
-      <div class="edu-item">
-        <div><strong>B.Sc. IT</strong> — K S School of Business Management, Gujarat University, Ahmedabad</div>
-        <span>March 2011 · 69.04%</span>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="nav-cta" href="Parth-Mistry-Resume.pdf" download>Resume <span aria-hidden="true">↗</span></a>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <section aria-labelledby="awards">
-    <h2 id="awards">Certifications &amp; Achievements</h2>
-    <ul class="checks">
-      <li>Cleared Exam 98-367: Microsoft Security Fundamentals</li>
-      <li>Event Mentor — Hack IT Competition, TechnoMantra 2013 (K S School of Business Management)</li>
-      <li>Event Mentor — HackBook Competition, TechnoMantra 2012</li>
-      <li>Runner-up Award — Logo Design Competition, TechnoMantra 2011</li>
-      <li>Team Member Award — Process Excellence Project 2013–14 (OSE), Synoverge Technologies Pvt. Ltd.</li>
-    </ul>
-  </section>
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="reveal is-visible">
+          <p class="eyebrow">Ahmedabad, India · Senior Software Engineer</p>
+          <h1 id="hero-title">Engineering enterprise software. <em>Building the future with AI.</em></h1>
+          <p class="hero-lead">
+            Senior Software Engineer with 13+ years of experience building scalable enterprise applications, SaaS platforms and AI-powered engineering solutions. I work across the complete software lifecycle — from architecture and product engineering to AI-driven development automation.
+          </p>
+          <ul class="hero-chips" aria-label="Core focus areas">
+            <li class="pill">.NET / C#</li>
+            <li class="pill">React / TypeScript</li>
+            <li class="pill">Enterprise SaaS</li>
+            <li class="pill">AI Agents</li>
+            <li class="pill">AWS / Kubernetes</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">
+              Explore my work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="Parth-Mistry-Resume.pdf" download>
+              Download Resume
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            </a>
+          </div>
+        </div>
 
-  <footer>
-    <span>© <span id="year">2026</span> Parth Mistry</span>
-    <button class="print-btn" type="button" onclick="window.print()">Print / Save as PDF</button>
+        <div class="terminal reveal is-visible" data-delay="1" role="img" aria-label="Profile summary: Parth Mistry, Software Consultant at Coherent. Focus: enterprise SaaS, AI agents, agentic SDLC. Stack: .NET 10, React, PostgreSQL, AWS. 13+ years experience.">
+          <div class="terminal-bar" aria-hidden="true">
+            <span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span>
+            <span class="terminal-title">~/profile.ts</span>
+          </div>
+          <pre aria-hidden="true"><span class="c-muted">// currently building at Coherent</span>
+<span class="c-key">const</span> profile = {
+  name:  <span class="c-str">"Parth Mistry"</span>,
+  role:  <span class="c-str">"Software Consultant @ Coherent"</span>,
+  focus: [<span class="c-str">"Enterprise SaaS"</span>, <span class="c-str">"AI Agents"</span>,
+          <span class="c-str">"Agentic SDLC"</span>],
+  stack: [<span class="c-str">".NET 10"</span>, <span class="c-str">"React"</span>, <span class="c-str">"PostgreSQL"</span>,
+          <span class="c-str">"AWS"</span>],
+  years: <span class="c-fn">13</span>+
+};</pre>
+          <div class="terminal-foot">
+            <span class="live-dot" aria-hidden="true"></span>
+            Coherent IQ · Spark Engine · Claude Code pipelines
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT I BUILD ================= -->
+    <section class="section" id="build" aria-labelledby="build-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Capabilities</p>
+          <h2 id="build-title">What I build</h2>
+          <p class="lead">Systems that sit where enterprise rigour meets modern AI — reliable enough for regulated workflows, fast enough for product teams.</p>
+        </div>
+
+        <div class="build-grid">
+          <article class="build-card reveal">
+            <div class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg>
+            </div>
+            <h3>Enterprise SaaS platforms</h3>
+            <p>Multi-tenant products with workflow orchestration, approval chains, audit trails, role-based access and integration-ready APIs.</p>
+            <ul class="mini-tags"><li>Multi-tenant</li><li>RBAC</li><li>Workflow engines</li><li>Audit trails</li></ul>
+          </article>
+
+          <article class="build-card reveal" data-delay="1">
+            <div class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"/></svg>
+            </div>
+            <h3>AI products &amp; assistants</h3>
+            <p>In-application copilots, Excel assistants, document intelligence and natural-language workflows that connect models to real business actions.</p>
+            <ul class="mini-tags"><li>Coherent Assistant</li><li>LLM features</li><li>MCP tools</li><li>Document AI</li></ul>
+          </article>
+
+          <article class="build-card reveal" data-delay="2">
+            <div class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="6" height="6" rx="1.5"/><rect x="15" y="4" width="6" height="6" rx="1.5"/><rect x="9" y="15" width="6" height="6" rx="1.5"/><path d="M9 7h6M6 10v2a3 3 0 0 0 3 3M18 10v2a3 3 0 0 1-3 3"/></svg>
+            </div>
+            <h3>Agentic engineering systems</h3>
+            <p>Multi-agent delivery pipelines that take work from ticket to reviewed pull request, with specialist agents, review gates and QA handoff.</p>
+            <ul class="mini-tags"><li>Claude Code</li><li>Subagents</li><li>Agentic SDLC</li><li>Orchestration</li></ul>
+          </article>
+
+          <article class="build-card reveal" data-delay="3">
+            <div class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 9a4.5 4.5 0 0 1 .5 8.97"/><path d="M12 12v8M9 17l3 3 3-3"/></svg>
+            </div>
+            <h3>Cloud-native backend systems</h3>
+            <p>.NET APIs, calculation engines, background jobs and Excel-to-service pipelines delivered on Kubernetes with observability built in.</p>
+            <ul class="mini-tags"><li>.NET 10</li><li>Kubernetes</li><li>PostgreSQL</li><li>Observability</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PROJECTS ================= -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Featured Projects</p>
+          <h2 id="work-title">Selected builds</h2>
+          <p class="lead">Four systems that show how I think about product, architecture and AI in production. Earlier work and full role history are below.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 01 Trustloom -->
+          <article class="project-card reveal">
+            <div class="project-visual">
+              <svg viewBox="0 0 520 176" role="img" aria-label="Architecture sketch: organisational documents flow through AI extraction into auditor-ready compliance evidence.">
+                <rect x="14" y="52" width="126" height="72" rx="10" class="dv-box"/>
+                <text x="77" y="84" text-anchor="middle" class="dv-title">Documents</text>
+                <text x="77" y="100" text-anchor="middle" class="dv-sub">policies · procedures</text>
+                <line x1="144" y1="88" x2="180" y2="88" class="dv-line"/>
+                <path d="M180 84 L188 88 L180 92 Z" class="dv-arrow"/>
+                <rect x="192" y="38" width="148" height="100" rx="12" class="dv-box dv-box--accent"/>
+                <text x="266" y="72" text-anchor="middle" class="dv-title">AI Extraction</text>
+                <text x="266" y="88" text-anchor="middle" class="dv-sub">structure · map · cite</text>
+                <rect x="214" y="102" width="104" height="6" rx="3" class="dv-chip"/>
+                <rect x="214" y="102" width="72" height="6" rx="3" class="dv-accent"/>
+                <rect x="214" y="114" width="76" height="6" rx="3" class="dv-chip"/>
+                <line x1="344" y1="88" x2="380" y2="88" class="dv-line"/>
+                <path d="M380 84 L388 88 L380 92 Z" class="dv-arrow"/>
+                <rect x="392" y="52" width="114" height="72" rx="10" class="dv-box"/>
+                <text x="449" y="82" text-anchor="middle" class="dv-title">Evidence</text>
+                <text x="449" y="98" text-anchor="middle" class="dv-sub">auditor-ready</text>
+                <text x="449" y="115" text-anchor="middle" class="dv-accent" style="font-family: var(--font-mono); font-size: 10px;">✓ ✓ ✓</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-index">01 · AI Compliance</p>
+              <h3>Trustloom</h3>
+              <p class="project-tagline">AI Compliance Automation</p>
+              <dl class="project-facts">
+                <div><dt>Problem</dt><dd>Compliance evidence lives scattered across organisational documents, making audits slow and manual.</dd></div>
+                <div><dt>What I built</dt><dd>An AI-powered, multi-tenant SaaS platform that turns organisational documents into structured, auditor-ready compliance evidence.</dd></div>
+                <div><dt>Outcome</dt><dd>A clear path from raw policy and process documents to reviewable, traceable evidence.</dd></div>
+              </dl>
+              <ul class="project-foot" aria-label="Tech and focus">
+                <li>Architecture</li><li>SaaS</li><li>AI</li><li>Multi-tenancy</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 02 AI SaaS Factory -->
+          <article class="project-card reveal" data-delay="1">
+            <div class="project-visual">
+              <svg viewBox="0 0 520 176" role="img" aria-label="Architecture sketch: a Jira ticket flows through an AI orchestrator with PO, DEV, QA and REVIEW subagents to a reviewed pull request.">
+                <rect x="14" y="56" width="104" height="64" rx="10" class="dv-box"/>
+                <text x="66" y="82" text-anchor="middle" class="dv-title">Jira Ticket</text>
+                <text x="66" y="98" text-anchor="middle" class="dv-sub">requirement</text>
+                <line x1="122" y1="88" x2="148" y2="88" class="dv-line"/>
+                <path d="M148 84 L156 88 L148 92 Z" class="dv-arrow"/>
+                <rect x="160" y="26" width="204" height="124" rx="12" class="dv-box dv-box--accent"/>
+                <text x="262" y="50" text-anchor="middle" class="dv-title">AI Orchestrator</text>
+                <text x="262" y="65" text-anchor="middle" class="dv-sub">parallel subagents · gated</text>
+                <rect x="175" y="80" width="40" height="22" rx="6" class="dv-chip"/>
+                <text x="195" y="95" text-anchor="middle" class="dv-title" style="font-size: 9px;">PO</text>
+                <rect x="221" y="80" width="40" height="22" rx="6" class="dv-chip"/>
+                <text x="241" y="95" text-anchor="middle" class="dv-title" style="font-size: 9px;">DEV</text>
+                <rect x="267" y="80" width="40" height="22" rx="6" class="dv-chip"/>
+                <text x="287" y="95" text-anchor="middle" class="dv-title" style="font-size: 9px;">QA</text>
+                <rect x="313" y="80" width="42" height="22" rx="6" class="dv-chip"/>
+                <text x="334" y="95" text-anchor="middle" class="dv-title" style="font-size: 8.5px;">REVIEW</text>
+                <text x="262" y="128" text-anchor="middle" class="dv-sub">multi-angle review · evidence gates</text>
+                <line x1="368" y1="88" x2="396" y2="88" class="dv-line"/>
+                <path d="M396 84 L404 88 L396 92 Z" class="dv-arrow"/>
+                <rect x="408" y="56" width="98" height="64" rx="10" class="dv-box"/>
+                <text x="457" y="82" text-anchor="middle" class="dv-title">Pull Request</text>
+                <text x="457" y="98" text-anchor="middle" class="dv-sub">reviewed &amp; tested</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-index">02 · Agentic Engineering</p>
+              <h3>AI SaaS Factory</h3>
+              <p class="project-tagline">Autonomous Engineering Workflow</p>
+              <dl class="project-facts">
+                <div><dt>Problem</dt><dd>Moving a ticket to a reviewed pull request involves slow, serial handoffs across requirements, development, review and QA.</dd></div>
+                <div><dt>What I built</dt><dd>A multi-agent software development workflow orchestrating Claude Code subagents through Jira ticket analysis, requirements, planning, implementation, multi-angle code and security review, testing and deployment.</dd></div>
+                <div><dt>Outcome</dt><dd>Shortens the path from ticket to pull request with a repeatable, gated pipeline.</dd></div>
+              </dl>
+              <ul class="project-foot" aria-label="Tech and focus">
+                <li>Claude</li><li>Agents</li><li>MCP</li><li>Automation</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 03 Coherent IQ -->
+          <article class="project-card reveal" data-delay="1">
+            <div class="project-visual">
+              <svg viewBox="0 0 520 176" role="img" aria-label="Architecture sketch: React front ends and an Excel Office.js add-in connect to a multi-tenant workflow and controls platform, which connects to the Spark Engine.">
+                <rect x="14" y="30" width="140" height="52" rx="10" class="dv-box"/>
+                <text x="84" y="52" text-anchor="middle" class="dv-title">React Front Ends</text>
+                <text x="84" y="68" text-anchor="middle" class="dv-sub">Vite · Redux · Zustand</text>
+                <rect x="14" y="96" width="140" height="52" rx="10" class="dv-box"/>
+                <text x="84" y="118" text-anchor="middle" class="dv-title">Excel Add-in</text>
+                <text x="84" y="134" text-anchor="middle" class="dv-sub">Office.js · custom fns</text>
+                <line x1="158" y1="56" x2="186" y2="56" class="dv-line"/>
+                <line x1="158" y1="122" x2="186" y2="122" class="dv-line"/>
+                <rect x="188" y="30" width="158" height="116" rx="12" class="dv-box dv-box--accent"/>
+                <text x="267" y="58" text-anchor="middle" class="dv-title">Workflow &amp; Controls</text>
+                <text x="267" y="76" text-anchor="middle" class="dv-sub">approvals · attestations</text>
+                <text x="267" y="92" text-anchor="middle" class="dv-sub">audit trails · RBAC</text>
+                <rect x="216" y="106" width="102" height="20" rx="6" class="dv-chip"/>
+                <text x="267" y="119" text-anchor="middle" class="dv-title" style="font-size: 8.5px;">multi-tenant</text>
+                <line x1="350" y1="88" x2="382" y2="88" class="dv-line"/>
+                <path d="M382 84 L390 88 L382 92 Z" class="dv-arrow"/>
+                <rect x="394" y="42" width="112" height="92" rx="10" class="dv-box"/>
+                <text x="450" y="72" text-anchor="middle" class="dv-title">Spark Engine</text>
+                <text x="450" y="90" text-anchor="middle" class="dv-sub">Excel models</text>
+                <text x="450" y="106" text-anchor="middle" class="dv-sub">→ APIs</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-index">03 · Enterprise SaaS</p>
+              <h3>Enterprise Workflow &amp; Controls Platform</h3>
+              <p class="project-tagline">Coherent IQ · Financial Services</p>
+              <dl class="project-facts">
+                <div><dt>Problem</dt><dd>Financial-services teams need controlled, auditable processes across approvals, attestations and multi-tenant access.</dd></div>
+                <div><dt>What I built</dt><dd>Coherent IQ — process orchestration, approval chains, attestations, audit trails and per-tenant RBAC, integrated with the Spark calculation engine, plus an in-Excel AI assistant (coherent-copilot) and a tenant-scoped MCP gateway design for AI agents.</dd></div>
+                <div><dt>Outcome</dt><dd>A unified control plane linking spreadsheets, models and governed workflow actions.</dd></div>
+              </dl>
+              <ul class="project-foot" aria-label="Tech and focus">
+                <li>.NET 10</li><li>React</li><li>PostgreSQL</li><li>AWS</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 04 Spark Engine -->
+          <article class="project-card reveal" data-delay="2">
+            <div class="project-visual">
+              <svg viewBox="0 0 520 176" role="img" aria-label="Architecture sketch: an Excel workbook is validated and versioned, processed by pluggable execution processors, and exposed through REST APIs.">
+                <rect x="10" y="56" width="106" height="66" rx="10" class="dv-box"/>
+                <text x="63" y="84" text-anchor="middle" class="dv-title">Excel</text>
+                <text x="63" y="100" text-anchor="middle" class="dv-sub">workbooks</text>
+                <line x1="118" y1="89" x2="132" y2="89" class="dv-line"/>
+                <path d="M132 85 L140 89 L132 93 Z" class="dv-arrow"/>
+                <rect x="144" y="56" width="110" height="66" rx="10" class="dv-box"/>
+                <text x="199" y="78" text-anchor="middle" class="dv-title">Validate</text>
+                <text x="199" y="91" text-anchor="middle" class="dv-title">&amp; version</text>
+                <text x="199" y="108" text-anchor="middle" class="dv-sub">releases</text>
+                <line x1="256" y1="89" x2="270" y2="89" class="dv-line"/>
+                <path d="M270 85 L278 89 L270 93 Z" class="dv-arrow"/>
+                <rect x="282" y="46" width="118" height="86" rx="12" class="dv-box dv-box--accent"/>
+                <text x="341" y="70" text-anchor="middle" class="dv-title">Processors</text>
+                <text x="341" y="86" text-anchor="middle" class="dv-sub" style="font-size: 8px;">JsSheet · Template</text>
+                <text x="341" y="100" text-anchor="middle" class="dv-sub" style="font-size: 8px;">ScriptService · Type3</text>
+                <line x1="402" y1="89" x2="416" y2="89" class="dv-line"/>
+                <path d="M416 85 L424 89 L416 93 Z" class="dv-arrow"/>
+                <rect x="430" y="56" width="80" height="66" rx="10" class="dv-box"/>
+                <text x="470" y="82" text-anchor="middle" class="dv-title">REST API</text>
+                <text x="470" y="98" text-anchor="middle" class="dv-sub">OpenAPI</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-index">04 · Calculation Engine</p>
+              <h3>Excel-to-API Calculation Engine</h3>
+              <p class="project-tagline">Coherent Spark Engine</p>
+              <dl class="project-facts">
+                <div><dt>Problem</dt><dd>Critical business logic often lives in spreadsheets that are hard to version, test and integrate with applications.</dd></div>
+                <div><dt>What I built</dt><dd>The Spark Engine — turns Excel workbooks into versioned services exposed through REST APIs, with validation, single and batch execution, testbeds, releases, execution history and generated OpenAPI docs.</dd></div>
+                <div><dt>Outcome</dt><dd>Excel models become governable, versioned API services that product teams can depend on.</dd></div>
+              </dl>
+              <ul class="project-foot" aria-label="Tech and focus">
+                <li>.NET 10</li><li>Excel</li><li>REST APIs</li><li>Redis</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="disclosure-note reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg>
+          Employer projects are described at a high level for public sharing. Deeper architecture walkthroughs and references are available on request.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= AI & AGENTIC ENGINEERING ================= -->
+    <section class="section ai-section" id="ai" aria-labelledby="ai-title">
+      <div class="wrap">
+        <div class="ai-shell reveal">
+          <p class="eyebrow">The Differentiator</p>
+          <h2 id="ai-title">AI &amp; Agentic Engineering</h2>
+          <p class="lead">AI isn’t a side experiment — it’s how I design products and how I ship software. From multi-agent delivery pipelines to assistants embedded inside enterprise workflows.</p>
+
+          <div class="ai-layout">
+            <div class="agent-flow" role="img" aria-label="Agentic delivery pipeline. Product requirements flow into an AI orchestrator that manages tasks, context and state, with a tenant-scoped MCP gateway for tools. Work fans out to PO, development and QA agents, then review, validation and release.">
+              <div class="flow-node" data-pillars="sdlc orchestration">
+                <span class="node-kicker">01 · Input</span>
+                <strong>Task / Product Requirements</strong>
+                <small>ticket · specs · acceptance criteria</small>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-node flow-node--core" data-pillars="sdlc orchestration integrations">
+                <span class="node-kicker">02 · Orchestration</span>
+                <strong>AI Orchestrator</strong>
+                <small>task management · context · state</small>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="agent-lanes">
+                <div class="flow-node" data-pillars="sdlc orchestration">
+                  <span class="node-kicker">Agent</span>
+                  <strong>PO Agent</strong>
+                  <small>Requirements</small>
+                </div>
+                <div class="flow-node" data-pillars="sdlc orchestration">
+                  <span class="node-kicker">Agent</span>
+                  <strong>Dev Agents</strong>
+                  <small>Implementation</small>
+                </div>
+                <div class="flow-node" data-pillars="sdlc orchestration quality">
+                  <span class="node-kicker">Agent</span>
+                  <strong>QA Agents</strong>
+                  <small>Testing</small>
+                </div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-node" data-pillars="sdlc quality">
+                <span class="node-kicker">03 · Quality Gate</span>
+                <strong>Review → Fix → Validate</strong>
+                <small>code · security · regression · evidence</small>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-node" data-pillars="sdlc quality">
+                <span class="node-kicker">04 · Output</span>
+                <strong>Release</strong>
+                <small>pull request · QA handoff · deployment</small>
+              </div>
+              <div class="flow-node" data-pillars="integrations" style="margin-top: 2px;">
+                <span class="node-kicker">Tool Access</span>
+                <strong>Tenant-scoped MCP Gateway</strong>
+                <small>agents trigger platform actions safely</small>
+              </div>
+            </div>
+
+            <div>
+              <div class="ai-tabs" role="tablist" aria-label="AI engineering pillars">
+                <button class="ai-tab" role="tab" id="tab-sdlc" aria-controls="panel-sdlc" aria-selected="true" data-pillar="sdlc" type="button">Agentic SDLC</button>
+                <button class="ai-tab" role="tab" id="tab-orchestration" aria-controls="panel-orchestration" aria-selected="false" tabindex="-1" data-pillar="orchestration" type="button">Multi-agent orchestration</button>
+                <button class="ai-tab" role="tab" id="tab-integrations" aria-controls="panel-integrations" aria-selected="false" tabindex="-1" data-pillar="integrations" type="button">AI integrations</button>
+                <button class="ai-tab" role="tab" id="tab-quality" aria-controls="panel-quality" aria-selected="false" tabindex="-1" data-pillar="quality" type="button">AI quality engineering</button>
+              </div>
+
+              <div class="ai-panel" role="tabpanel" id="panel-sdlc" aria-labelledby="tab-sdlc" data-panel="sdlc">
+                <p class="panel-mono">01 · End-to-end delivery</p>
+                <h3>Agentic SDLC</h3>
+                <p>Software delivery orchestrated by AI from requirement to release, with the checkpoints and evidence a real engineering team needs.</p>
+                <ul>
+                  <li>Jira ticket analysis → requirements → technical planning</li>
+                  <li>Implementation, multi-angle code &amp; security review, testing and QA handoff</li>
+                  <li>Explicit gates, severity rules and evidence requirements at every phase</li>
+                </ul>
+              </div>
+
+              <div class="ai-panel" role="tabpanel" id="panel-orchestration" aria-labelledby="tab-orchestration" data-panel="orchestration" hidden>
+                <p class="panel-mono">02 · Specialised agents</p>
+                <h3>Multi-agent orchestration</h3>
+                <p>Role-specialised agents coordinated through shared context, state and task management — so parallel work stays traceable.</p>
+                <ul>
+                  <li>PO, development, QA, review and documentation agents</li>
+                  <li>Task queues, checkpoints, retry limits and progress tracking</li>
+                  <li>Parallel execution across multiple repositories and layers</li>
+                </ul>
+              </div>
+
+              <div class="ai-panel" role="tabpanel" id="panel-integrations" aria-labelledby="tab-integrations" data-panel="integrations" hidden>
+                <p class="panel-mono">03 · Models in the product</p>
+                <h3>AI integrations</h3>
+                <p>Assistants and agent tools that connect safely to real enterprise workflows, not just chat windows.</p>
+                <ul>
+                  <li>Coherent Assistant (“coherent-copilot”) inside Excel, linking spreadsheets to workflows</li>
+                  <li>Tenant-scoped MCP gateway design for safe AI agent actions</li>
+                  <li>MCP-based integrations and platform workflow triggers</li>
+                </ul>
+              </div>
+
+              <div class="ai-panel" role="tabpanel" id="panel-quality" aria-labelledby="tab-quality" data-panel="quality" hidden>
+                <p class="panel-mono">04 · Trust the output</p>
+                <h3>AI quality engineering</h3>
+                <p>Automated review and validation built into every run, so agent output meets a senior engineer’s bar.</p>
+                <ul>
+                  <li>Staff-level .NET backend and React/TypeScript code-review prompts</li>
+                  <li>Security, database, performance and UI/UX audit passes</li>
+                  <li>Data-validation checklists, regression gates and QA handoff</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Professional Experience</p>
+          <h2 id="exp-title">Where I’ve built</h2>
+          <p class="lead">13+ years across fintech, contract lifecycle management, insurance, healthcare and marketing — from product engineering to platform architecture.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Coherent -->
+          <article class="role-card reveal">
+            <div class="role-head">
+              <h3>Coherent</h3>
+              <span class="role-date">Nov 2019 – Present</span>
+            </div>
+            <p class="role-title">Software Consultant</p>
+
+            <div class="exp-projects">
+              <div class="exp-project">
+                <h4>Coherent IQ — Enterprise Workflow &amp; Controls Platform</h4>
+                <p class="proj-role">Enterprise workflow orchestration, approvals, attestations, audit trails and AI for financial services</p>
+                <ul>
+                  <li>Work on an enterprise workflow and controls platform for financial services, running process orchestration, approval chains, attestations and audit trails across multiple tenants, integrated with the Spark calculation engine.</li>
+                  <li>Deliver across a .NET 10 backend (EF Core, PostgreSQL, Redis, per-tenant role-based access control) and React/TypeScript front ends (Vite, Redux Toolkit, Zustand, Tailwind), with Keycloak login, a shared TypeScript SDK, an Excel add-in built on Office.js with custom Excel functions, and Kubernetes on AWS deployed with Flux.</li>
+                  <li>AI product: Coherent Assistant (“coherent-copilot”), an AI assistant inside Excel that connects spreadsheets to platform workflows; contributing to a tenant-scoped MCP gateway design so AI agents can safely trigger platform actions.</li>
+                  <li>AI-driven engineering: delivery runs through a Claude Code pipeline of specialised subagents — Jira ticket analysis, requirements, planning, implementation, multi-angle code and security review, testing and QA handoff — cutting the time from ticket to pull request.</li>
+                </ul>
+              </div>
+
+              <div class="exp-project">
+                <h4>Coherent Spark Engine — Excel-to-Service Calculation Engine</h4>
+                <p class="proj-role">Turns Excel workbooks into versioned services that run through REST APIs</p>
+                <ul>
+                  <li>Tech stack: C# / .NET 10, ASP.NET Core Web API, EF Core on SQL Server or PostgreSQL, Redis cache, Keycloak/JWT auth; FlexCel and OpenXML for Excel files; NLog, Elastic APM and OpenTelemetry for logging and monitoring.</li>
+                  <li>Architecture: layered solution (Client API → Manager → Repository/Storage) with pluggable execution processors (JsSheet, ScriptService, Template, Type3) plus background and testbed jobs.</li>
+                  <li>Core features: Excel upload and validation, single and batch execution, versioning and releases, execution history and logs, import/export and generated OpenAPI docs; supporting features include testbeds, permissioned file/folder management, JSONata transforms, PDF/document generation and usage analytics.</li>
+                  <li>Delivery: Docker image (Red Hat UBI 9) built by GitHub Actions with Trivy and Sonar scans, pushed to AWS ECR and deployed to Kubernetes via Helm; tests use MSTest, xUnit and Moq.</li>
+                </ul>
+                <p class="stack-line"><strong>Stack:</strong> .NET 10 · ASP.NET Core · EF Core · SQL Server / PostgreSQL · Redis · Keycloak · FlexCel · OpenXML · AWS · Kubernetes · Helm · GitHub Actions · OpenTelemetry</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Apttus -->
+          <article class="role-card role-compact reveal">
+            <div class="role-head">
+              <h3>Apttus Software Pvt. Ltd.</h3>
+              <span class="role-date">Oct 2017 – Nov 2019</span>
+            </div>
+            <p class="role-title">Software Engineer</p>
+            <p><strong>Contract Life Cycle Management (CLM)</strong> — cloud-based CLM product for mid-office teams with document generation, collaborative review, e-signature, clause obligation and risk profiling, and intelligent document import using KIRA, built on the Apttus Intelligent Cloud. Individual contributor backend developer owning analysis, development and unit testing of user stories in an Agile team.</p>
+            <p class="stack-line"><strong>Stack:</strong> ASP.NET Core · C# · Azure · Docker · Kubernetes · Microservices · SQL Server · Web API · Dapper.NET · Entity Framework · Jenkins</p>
+          </article>
+
+          <!-- Capgemini -->
+          <article class="role-card role-compact reveal">
+            <div class="role-head">
+              <h3>Capgemini Technology Services India Ltd.</h3>
+              <span class="role-date">Apr 2016 – Oct 2017</span>
+            </div>
+            <p class="role-title">Senior Software Engineer</p>
+            <p><strong>Cell Processing Application</strong> — protocol builder for a cell-washing device, generating machine commands and programmable instruction XML files from user-defined configurations, with conditional state transitions, device environment setup and data communication. Developed new functionality in an Agile team with impact analysis, unit testing and documentation.</p>
+            <p class="stack-line"><strong>Stack:</strong> ASP.NET · C# · AngularJS · SQL Server 2012 · MVC · Bootstrap · Web API · WCF · Entity Framework · Kendo UI · Sass</p>
+          </article>
+
+          <!-- Milestone -->
+          <article class="role-card role-compact reveal">
+            <div class="role-head">
+              <h3>Milestone Internet Marketing Pvt. Ltd.</h3>
+              <span class="role-date">Aug 2015 – Mar 2016</span>
+            </div>
+            <p class="role-title">Software Engineer</p>
+            <p><strong>Unalytix</strong> — web-based analytics tool for aggregated analysis of clients’ digital activities and web presence across social media and online advertising, extracting data from multiple APIs for reporting. <strong>Hub</strong> — SSO application authenticating users across all company products for internal and external users, with AngularJS UI development.</p>
+            <p class="stack-line"><strong>Stack:</strong> ASP.NET · C# · AngularJS · SQL Server 2012 · MVC · Bootstrap · Web API · Dapper.NET · SSO · OneLogin</p>
+          </article>
+
+          <!-- Synoverge -->
+          <article class="role-card role-compact reveal">
+            <div class="role-head">
+              <h3>Synoverge Technologies Pvt. Ltd.</h3>
+              <span class="role-date">Apr 2013 – Jul 2015</span>
+            </div>
+            <p class="role-title">Software Engineer · Ahmedabad</p>
+            <p>Built web and cloud applications spanning sports performance, form building, reusable enterprise architecture, legacy modernisation estimation, energy analytics and professional-services contracting.</p>
+            <p class="stack-line"><strong>Stack:</strong> ASP.NET · C# · MVC · WCF · Web API · Entity Framework · jQuery · Bootstrap · SQL Server · Crystal Reports · Azure</p>
+
+            <details class="earlier-projects">
+              <summary>Explore 6 earlier projects (2013–2015)</summary>
+              <div class="earlier-grid">
+                <div class="earlier-item">
+                  <span class="e-index">01</span>
+                  <h5>FactorPrep</h5>
+                  <span class="e-date">Jan – Jul 2015</span>
+                  <p>Web-based athlete exercise and assessment program with scheduling, team and athlete management; improved application performance and guided remote developers.</p>
+                </div>
+                <div class="earlier-item">
+                  <span class="e-index">02</span>
+                  <h5>iForms</h5>
+                  <span class="e-date">Sep 2014 – Jan 2015</span>
+                  <p>Cloud-based form builder to create, preview, publish and share drag-and-drop forms without coding, with template support.</p>
+                </div>
+                <div class="earlier-item">
+                  <span class="e-index">03</span>
+                  <h5>Sample Architecture</h5>
+                  <span class="e-date">Jun – Sep 2014</span>
+                  <p>Reusable base architecture with a pluggable library: Windows Task Scheduler, OpenXML Excel reader/writer, caching, authentication/authorization, exception handling and localization.</p>
+                </div>
+                <div class="earlier-item">
+                  <span class="e-index">04</span>
+                  <h5>OSE — One Service Estimator</h5>
+                  <span class="e-date">Apr – May 2014</span>
+                  <p>Estimation tool for the resource and effort required to modernise legacy systems, with an Excel Task Pane application and modular WCF/Web API architecture with caching.</p>
+                </div>
+                <div class="earlier-item">
+                  <span class="e-index">05</span>
+                  <h5>ELEAP — Extended Lean Energy Acceleration Platform</h5>
+                  <span class="e-date">Feb – Apr 2014</span>
+                  <p>Energy-consumption analytics tool with Excel uploads, dynamic reports, Highcharts dashboards and Google Maps visualisations.</p>
+                </div>
+                <div class="earlier-item">
+                  <span class="e-index">06</span>
+                  <h5>PSC Assistant — Professional Service Contract Assistant</h5>
+                  <span class="e-date">Apr 2013 – Jan 2014</span>
+                  <p>Salesforce-integrated financial application for estimating service-contract effort, with multi-language support, custom workflows and customised Crystal Reports.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Technical Expertise</p>
+          <h2 id="skills-title">Tools of the trade</h2>
+          <p class="lead">Deep in the .NET ecosystem, fluent across modern front ends, cloud delivery and AI agent tooling.</p>
+        </div>
+
+        <div class="skill-grid">
+          <div class="skill-card skill-card--wide reveal">
+            <p class="skill-label">AI &amp; Agents</p>
+            <ul class="skill-chips">
+              <li>Coherent Assistant (“coherent-copilot”)</li>
+              <li>MCP gateway design</li>
+              <li>Claude Code subagent pipelines</li>
+              <li>Claude multi-agent orchestration</li>
+              <li>Prompt engineering for code review &amp; UI/UX audits</li>
+              <li>Agentic SDLC design</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <p class="skill-label">Backend &amp; Languages</p>
+            <ul class="skill-chips">
+              <li>C#</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>.NET 10</li>
+              <li>ASP.NET Core</li><li>Web API</li><li>MVC</li><li>WCF</li>
+              <li>Entity Framework Core</li><li>Dapper.NET</li><li>Microservices</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal" data-delay="1">
+            <p class="skill-label">Frontend &amp; UI</p>
+            <ul class="skill-chips">
+              <li>React</li><li>Vite</li><li>Redux Toolkit</li><li>Zustand</li><li>Tailwind</li>
+              <li>Angular</li><li>AngularJS</li><li>jQuery</li><li>Bootstrap</li>
+              <li>HTML</li><li>JSON</li><li>XML</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <p class="skill-label">Data &amp; Caching</p>
+            <ul class="skill-chips">
+              <li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li><li>Redis</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal" data-delay="1">
+            <p class="skill-label">Excel &amp; Documents</p>
+            <ul class="skill-chips">
+              <li>Office.js add-ins</li><li>Custom Excel functions</li><li>FlexCel</li>
+              <li>OpenXML</li><li>JSONata</li><li>PDF/document generation</li><li>Crystal Reports</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <p class="skill-label">Auth &amp; Identity</p>
+            <ul class="skill-chips">
+              <li>Keycloak</li><li>JWT</li><li>SSO</li><li>Multi-tenant RBAC</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal" data-delay="1">
+            <p class="skill-label">Cloud &amp; DevOps</p>
+            <ul class="skill-chips">
+              <li>AWS (ECR)</li><li>Azure</li><li>Kubernetes</li><li>Docker</li><li>Helm</li>
+              <li>Flux</li><li>GitHub Actions</li><li>Jenkins</li><li>SonarQube</li><li>Trivy</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <p class="skill-label">Observability &amp; Testing</p>
+            <ul class="skill-chips">
+              <li>NLog</li><li>Elastic APM</li><li>OpenTelemetry</li>
+              <li>MSTest</li><li>xUnit</li><li>Moq</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal" data-delay="1">
+            <p class="skill-label">Tools &amp; Version Control</p>
+            <ul class="skill-chips">
+              <li>Git</li><li>TFS</li><li>Jira</li><li>Agile / Scrum</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WRITING ================= -->
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+        <div class="writing-panel reveal">
+          <div>
+            <p class="eyebrow">Writing &amp; Insights</p>
+            <h3 id="writing-title">Notes from the build</h3>
+            <p>I share practical lessons on enterprise architecture, agentic delivery and building AI products — the decisions, trade-offs and experiments behind the work.</p>
+            <a class="btn btn-secondary" href="https://bit.ly/PMistryLN" target="_blank" rel="noopener">
+              Follow on LinkedIn
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+          <ul class="topic-list" aria-label="Topics I write about">
+            <li><span class="t-num">01</span> Designing agentic SDLCs that actually ship</li>
+            <li><span class="t-num">02</span> From Excel workbooks to versioned APIs</li>
+            <li><span class="t-num">03</span> Multi-tenant architecture: RBAC, approvals, audit trails</li>
+            <li><span class="t-num">04</span> Prompting staff-level code review</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION & CERTIFICATIONS ================= -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Background</p>
+          <h2 id="edu-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="cred-grid">
+          <div class="cred-card reveal">
+            <h3>Education</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>M.Sc. Information Technology</strong>
+                <span>K S School of Business Management, Gujarat University, Ahmedabad · 2013</span>
+              </li>
+              <li>
+                <strong>B.Sc. Information Technology</strong>
+                <span>K S School of Business Management, Gujarat University, Ahmedabad · 2011</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cred-card reveal" data-delay="1">
+            <h3>Certifications &amp; Achievements</h3>
+            <ul class="cert-list">
+              <li>Microsoft Exam 98-367: Microsoft Security Fundamentals</li>
+              <li>Team Member Award — Process Excellence Project 2013–14 (OSE), Synoverge Technologies</li>
+              <li>Event Mentor — Hack IT Competition, TechnoMantra 2013</li>
+              <li>Event Mentor — HackBook Competition, TechnoMantra 2012</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build something dependable — <em>and intelligent.</em></h2>
+          <p>Open to conversations about senior engineering roles, platform architecture, AI product work and technology partnerships.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:parthjmistry@gmail.com">
+              parthjmistry@gmail.com
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <button class="btn btn-secondary" type="button" data-copy-email="parthjmistry@gmail.com">Copy email</button>
+            <a class="btn btn-secondary" href="https://bit.ly/PMistryLN" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn-secondary" href="https://github.com/pmist" target="_blank" rel="noopener">GitHub ↗</a>
+            <span class="copy-note" data-copy-note aria-live="polite"></span>
+          </div>
+          <ul class="contact-meta">
+            <li>Ahmedabad, India</li>
+            <li><a href="tel:+919722036003">+91 97220 36003</a></li>
+            <li>Software Consultant · Coherent</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Parth Mistry · Designed &amp; built with care — and Claude Code.</span>
+      <ul class="footer-links">
+        <li><a href="mailto:parthjmistry@gmail.com">Email</a></li>
+        <li><a href="https://bit.ly/PMistryLN" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/pmist" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="Parth-Mistry-Resume.pdf" download>Resume PDF</a></li>
+      </ul>
+    </div>
   </footer>
-</div>
-<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
