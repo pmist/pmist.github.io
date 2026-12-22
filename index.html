@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parth Mistry — Software Consultant</title>
+  <meta name="description" content="Parth Mistry — Software Consultant at Coherent. 13+ years building enterprise .NET platforms, Excel-to-API calculation engines, and AI-assisted engineering workflows." />
+  <meta property="og:title" content="Parth Mistry — Software Consultant" />
+  <meta property="og:description" content="13+ years building enterprise .NET platforms, Excel-to-API calculation engines, and AI-assisted engineering workflows." />
+  <meta property="og:type" content="profile" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2b3d'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='700' fill='%23f5f3ee' text-anchor='middle'%3EPM%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --ink: #172026;
+      --muted: #5a6871;
+      --line: #dfe4e6;
+      --paper: #fbfaf7;
+      --card: #ffffff;
+      --accent: #0f4c5c;
+      --accent-soft: #e8f0f1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page { max-width: 900px; margin: 0 auto; padding: 56px 28px 72px; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(15,76,92,.3); }
+    a:hover { border-bottom-color: var(--accent); }
+
+    /* Header */
+    header.hero { border-bottom: 2px solid var(--ink); padding-bottom: 26px; margin-bottom: 34px; }
+    .eyebrow { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 10px; }
+    h1 { font-size: clamp(34px, 5.5vw, 50px); line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 8px; font-weight: 800; }
+    .role { font-size: 19px; font-weight: 600; color: var(--ink); margin: 0 0 12px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 8px 16px; color: var(--muted); font-size: 14.5px; margin: 0; padding: 0; list-style: none; }
+    .contact li { display: flex; align-items: center; gap: 6px; }
+    .contact svg { width: 15px; height: 15px; flex: none; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* Sections */
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 13px; letter-spacing: .15em; text-transform: uppercase; color: var(--accent);
+      margin: 0 0 16px; padding-bottom: 7px; border-bottom: 1px solid var(--line); font-weight: 800;
+    }
+    p { margin: 0 0 12px; }
+    .summary { font-size: 16px; }
+    .summary strong { font-weight: 650; }
+
+    /* Experience */
+    .job { position: relative; padding-left: 22px; margin-bottom: 30px; }
+    .job::before { content: ""; position: absolute; left: 0; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .job::after { content: ""; position: absolute; left: 3.5px; top: 19px; bottom: -18px; width: 1px; background: var(--line); }
+    .job:last-child::after { display: none; }
+    .job-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; margin-bottom: 2px; }
+    h3 { font-size: 18px; margin: 0; letter-spacing: -0.01em; font-weight: 750; }
+    .dates { font-size: 13.5px; color: var(--muted); white-space: nowrap; font-weight: 600; }
+    .role-line { color: var(--accent); font-weight: 650; font-size: 14.5px; margin: 0 0 12px; }
+    .project { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 10px; margin: 12px 0 14px; }
+    .project h4 { margin: 0 0 4px; font-size: 15.5px; font-weight: 750; }
+    .project .sub { color: var(--muted); font-size: 13.5px; margin: 0 0 10px; }
+    ul { margin: 0 0 10px; padding-left: 19px; }
+    li { margin-bottom: 6px; }
+    li::marker { color: var(--accent); }
+    .tag { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; background: var(--accent-soft); color: var(--accent); padding: 2px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
+    .mini-label { font-weight: 700; color: var(--ink); }
+    .stack { font-size: 13.5px; color: var(--muted); }
+    .stack strong { color: var(--ink); }
+
+    /* AI section */
+    .ai-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .ai-list li { position: relative; padding-left: 18px; margin: 0; }
+    .ai-list li::before { content: ""; position: absolute; left: 0; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: 180px 1fr; gap: 0; border-top: 1px solid var(--line); }
+    .skills dt, .skills dd { padding: 9px 0; border-bottom: 1px solid var(--line); margin: 0; }
+    .skills dt { font-weight: 700; font-size: 13.5px; color: var(--ink); padding-right: 16px; }
+    .skills dd { color: var(--muted); font-size: 14px; }
+
+    /* Education */
+    .edu { display: grid; gap: 10px; }
+    .edu-item { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; }
+    .edu-item strong { font-weight: 700; }
+    .edu-item span { color: var(--muted); font-size: 14px; }
+
+    /* Achievements */
+    .checks { list-style: none; padding: 0; margin: 0; }
+    .checks li { position: relative; padding-left: 22px; margin-bottom: 7px; }
+    .checks li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 800; }
+
+    footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+    .print-btn {
+      font: inherit; font-size: 13px; font-weight: 650; color: var(--accent); background: var(--accent-soft);
+      border: 1px solid rgba(15,76,92,.2); border-radius: 7px; padding: 5px 12px; cursor: pointer;
+    }
+    .print-btn:hover { background: #dce9eb; }
+
+    @media (max-width: 640px) {
+      .page { padding: 36px 18px 56px; }
+      body { font-size: 15px; }
+      .skills { grid-template-columns: 1fr; }
+      .skills dt { padding-bottom: 0; border-bottom: 0; }
+      .skills dd { padding-top: 2px; }
+      .job { padding-left: 18px; }
+      .project { padding: 14px 14px 8px; }
+      .tag { display: inline-block; margin: 4px 6px 0 0; }
+    }
+    @media print {
+      body { background: #fff; font-size: 10.5pt; line-height: 1.45; color: #000; }
+      .page { max-width: none; padding: 0; }
+      a { color: inherit; border-bottom: 0; }
+      .print-btn { display: none; }
+      .project { break-inside: avoid; border-color: #ccc; padding: 10px 12px 6px; }
+      .job { break-inside: avoid; margin-bottom: 18px; }
+      section { margin-bottom: 20px; }
+      h2 { margin-bottom: 10px; }
+      header.hero { padding-bottom: 14px; margin-bottom: 20px; }
+      .job::after { display: none; }
+      footer { display: none; }
+      @page { margin: 14mm; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <p class="eyebrow">Resume</p>
+    <h1>Parth Mistry</h1>
+    <p class="role">Software Consultant · Coherent</p>
+    <ul class="contact">
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+        <a href="mailto:parthjmistry@gmail.com">parthjmistry@gmail.com</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+        <a href="tel:+919722036003">+91 97220 36003</a>, <a href="tel:+919723194044">+91 97231 94044</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3"/></svg>
+        <a href="https://bit.ly/PMistryLN" target="_blank" rel="noopener">bit.ly/PMistryLN</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Ahmedabad, India
+      </li>
+    </ul>
+  </header>
+
+  <section aria-labelledby="summary">
+    <h2 id="summary">Summary</h2>
+    <p class="summary">
+      Software Consultant with <strong>13+ years of experience</strong> designing, building, and scaling enterprise .NET applications across fintech, contract lifecycle management (CLM), insurance, healthcare, and internet marketing domains. Currently at <strong>Coherent</strong>, working on <strong>Coherent IQ</strong> — an enterprise workflow and controls platform for financial services — and the <strong>Coherent Spark Engine</strong>, which turns Excel workbooks into versioned services exposed as REST APIs.
+    </p>
+    <p class="summary">
+      Deep hands-on expertise in .NET 10 / C#, ASP.NET Core, EF Core, PostgreSQL, SQL Server, Redis, React, TypeScript, and cloud-native delivery on AWS with Kubernetes. Experienced in AI-assisted and agentic engineering: builds and operates multi-agent delivery pipelines (Claude Code subagents, OpenCode orchestration) spanning requirements analysis, planning, implementation, code/security review, testing, and QA handoff. Hands-on with ChatGPT, Claude, Cursor, Devin, and OpenCode since the early days of ChatGPT.
+    </p>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Coherent</h3>
+        <span class="dates">Nov 2019 – Present</span>
+      </div>
+      <p class="role-line">Software Consultant</p>
+
+      <div class="project">
+        <h4>Coherent IQ — Enterprise Workflow &amp; Controls Platform</h4>
+        <ul>
+          <li>Enterprise workflow and controls platform for financial services, running process orchestration, approval chains, attestations, and audit trails across multiple tenants, integrated with the Coherent Spark calculation engine that turns Excel models into APIs.</li>
+          <li>Works across a .NET 10 backend (EF Core, PostgreSQL, Redis, per-tenant role-based access control) and React/TypeScript front ends (Vite, Redux Toolkit, Zustand, Tailwind), with Keycloak login, a shared TypeScript SDK, and an Excel add-in built on Office.js with custom Excel functions.</li>
+          <li>Delivers on Kubernetes on AWS, deployed with Flux.</li>
+          <li><span class="mini-label">AI product highlights:</span> worked on the <strong>Coherent Assistant (“coherent-copilot”)</strong>, an AI assistant inside Excel that connects spreadsheets to platform workflows; contributing to the design of a tenant-scoped <strong>MCP gateway for AI agents</strong> so agents can safely trigger platform actions.</li>
+          <li><span class="mini-label">AI-driven engineering:</span> delivery runs through a <strong>Claude Code pipeline of specialised subagents</strong> covering Jira ticket analysis, requirements, planning, implementation, multi-angle code and security review, testing, and QA handoff — reducing the time from ticket to pull request.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h4>Coherent Spark Engine — Excel-to-Service Calculation Engine</h4>
+        <ul>
+          <li>Turns Excel workbooks into versioned services that run through REST APIs.</li>
+          <li><span class="mini-label">Tech stack:</span> C# / .NET 10, ASP.NET Core Web API, EF Core (SQL Server / PostgreSQL), Redis cache, Keycloak/JWT authentication, FlexCel and OpenXML for Excel file handling, and NLog, Elastic APM, and OpenTelemetry for logging and monitoring.</li>
+          <li><span class="mini-label">Architecture:</span> layered solution — Client API → Manager → Repository/Storage — with pluggable execution processors (JsSheet, ScriptService, Template, Type3) plus background and testbed jobs.</li>
+          <li><span class="mini-label">Core features:</span> Excel upload and validation, single and batch service execution, versioning and releases, execution history and logs, import/export, and generated OpenAPI documentation.</li>
+          <li><span class="mini-label">Supporting features:</span> testbeds (test case generation, runs, result comparison, Excel downloads), file and folder management with permissions, JSONata transforms, PDF/document generation, and usage analytics.</li>
+          <li><span class="mini-label">Delivery:</span> Docker image (Red Hat UBI 9) built with GitHub Actions including Trivy and Sonar scans, pushed to AWS ECR, and deployed to Kubernetes via Helm. Tests use MSTest, xUnit, and Moq.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Apttus Software Pvt. Ltd.</h3>
+        <span class="dates">Oct 2017 – Nov 2019</span>
+      </div>
+      <p class="role-line">Software Engineer</p>
+      <div class="project">
+        <h4>Contract Life Cycle Management (CLM)</h4>
+        <p class="sub">Cloud-based CLM product for mid-office teams supporting document generation, collaborative review, e-signature, clause obligation and risk profiling, and intelligent document import using KIRA, built on the Apttus Intelligent Cloud.</p>
+        <ul>
+          <li>Worked as an individual contributor backend developer, owning analysis, development, and unit testing of assigned user stories and participating in Agile ceremonies with a remote team.</li>
+          <li class="stack"><strong>Stack:</strong> ASP.NET Core, C#, Azure, Docker, Kubernetes, microservices, SQL Server, Web API, Dapper.NET, Entity Framework, Jenkins, and third-party integrations.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Capgemini Technology Services India Ltd.</h3>
+        <span class="dates">Apr 2016 – Oct 2017</span>
+      </div>
+      <p class="role-line">Senior Software Engineer</p>
+      <div class="project">
+        <h4>Cell Processing Application</h4>
+        <p class="sub">Protocol builder for a cell-washing device, generating machine commands and programmable instruction XML files from user-defined configurations, with conditional state transitions, device environment setup, and data communication.</p>
+        <ul>
+          <li>Developed new functionality as an ASP.NET developer in an Agile team; handled impact analysis, unit testing, and documentation of user stories.</li>
+          <li class="stack"><strong>Stack:</strong> ASP.NET, C#, AngularJS, SQL Server 2012, MVC, Bootstrap, Web API, WCF, Entity Framework, Enterprise Library, Kendo UI, Sass.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Milestone Internet Marketing Pvt. Ltd.</h3>
+        <span class="dates">Aug 2015 – Mar 2016</span>
+      </div>
+      <p class="role-line">Software Engineer</p>
+      <div class="project">
+        <h4>Unalytix <span class="tag">Nov 2015 – Mar 2016</span></h4>
+        <p class="sub">Web-based analytics tool for aggregated analysis of clients’ digital activities and web presence across social media and online advertising; extracted and aggregated data from multiple APIs for reporting.</p>
+        <p class="stack"><strong>Stack:</strong> ASP.NET, C#, AngularJS, SQL Server 2012, MVC, Bootstrap, Web API, Dapper.NET, SSO.</p>
+      </div>
+      <div class="project">
+        <h4>Hub <span class="tag">Aug 2015 – Nov 2015</span></h4>
+        <p class="sub">SSO application providing authentication for all company products for internal and external users; contributed to the AngularJS-based UI.</p>
+        <p class="stack"><strong>Stack:</strong> ASP.NET, C#, AngularJS, SQL Server 2012, MVC, Bootstrap, Web API, Dapper.NET, SSO, OneLogin.</p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Synoverge Technologies Pvt. Ltd.</h3>
+        <span class="dates">Apr 2013 – Jul 2015</span>
+      </div>
+      <p class="role-line">Software Engineer · Ahmedabad</p>
+      <ul>
+        <li><span class="mini-label">FactorPrep (Jan – Jul 2015):</span> web-based athlete exercise and assessment program with scheduling, team, and athlete management; improved application performance and guided remote team members on efficient coding. <span class="stack">ASP.NET, C#, jQuery, SQL Server 2008, Bootstrap, WCF, Enterprise Library.</span></li>
+        <li><span class="mini-label">iForms (Sep 2014 – Jan 2015):</span> cloud-based form builder to create, preview, publish, and share drag-and-drop forms with template support. <span class="stack">ASP.NET, C#, MVC, jQuery, SQL Server 2008, Crystal Reports, Bootstrap, WCF, Azure.</span></li>
+        <li><span class="mini-label">Sample Architecture (Jun – Sep 2014):</span> reusable base architecture with a pluggable library — Windows Task Scheduler, OpenXML Excel reader/writer, caching, authentication/authorization, exception handling, and localization. <span class="stack">ASP.NET, C#, MVC 4, SQL Server 2008, Crystal Reports, WCF, AppFabric Cache.</span></li>
+        <li><span class="mini-label">OSE – One Service Estimator (Apr – May 2014):</span> estimation tool for resource and effort required to upgrade legacy systems, with an Excel Task Pane application and modular WCF/Web API architecture with caching. <span class="stack">ASP.NET, C#, MVC 4, jQuery, Knockout.js, SQL Server 2008, SSRS, Web API, WCF, Entity Framework, AutoMapper, MEF.</span></li>
+        <li><span class="mini-label">ELEAP – Extended Lean Energy Acceleration Platform (Feb – Apr 2014):</span> energy-consumption analytics tool with Excel uploads, dynamic reports, Highcharts dashboards, and Google Maps visualisations. <span class="stack">ASP.NET, C#, MVC 4, jQuery, SQL Server 2008, Crystal Reports, Bootstrap, WCF, Highcharts, Google Maps API.</span></li>
+        <li><span class="mini-label">PSC Assistant – Professional Service Contract Assistant (Apr 2013 – Jan 2014):</span> financial application for estimating resources and effort on service-oriented contracts, integrated with Salesforce CRM, with multi-language support, custom workflows, and Crystal Reports. <span class="stack">ASP.NET 4.5, C#, MVC 4, jQuery, SQL Server 2008, Crystal Reports, Bootstrap, WCF, Salesforce.</span></li>
+      </ul>
+    </article>
+  </section>
+
+  <section aria-labelledby="ai">
+    <h2 id="ai">AI Experience</h2>
+    <ul class="ai-list">
+      <li><strong>Multi-agent delivery orchestration (OpenCode):</strong> built a multi-agent orchestration setup used across multiple repositories, with role-specialised agents for requirements, planning, backend/frontend implementation, code review, testing, documentation, and DevOps. Includes gated phases, checkpoints, retry limits, feature queues, and progress tracking.</li>
+      <li><strong>Agentic SDLC workflow (“SaaS Factory”):</strong> designed a 21-step AI-agent workflow index covering discovery and requirements, UI/UX design, technical planning, test generation, backend/frontend execution, review, security/database/performance/UX audits, remediation, regression, documentation, and release readiness — with explicit gates, severity rules, and evidence requirements.</li>
+      <li><strong>Prompt engineering for engineering quality:</strong> authored a reusable prompt library for staff-level .NET backend and React/Next.js frontend code reviews, UI/UX audits, data-validation checklists, and design-quality standards.</li>
+      <li><strong>AI product design (warehouse operations):</strong> authored an AI feature roadmap for a warehouse management platform, covering pick-route optimisation, pick-exception intelligence, smart slotting, cycle-count targeting, inventory “truth score”, replenishment recommendations, oversell risk guard, natural-language operational queries, embedded AI summaries, and generative listing assistance.</li>
+      <li><strong>AI tooling:</strong> hands-on experience with ChatGPT, Claude, Cursor, Devin, OpenCode, Claude Code subagent pipelines, and MCP-based agent integrations.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Technical Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>C#, TypeScript, JavaScript, SQL, HTML, JSON, XML</dd>
+      <dt>Backend</dt><dd>.NET 10, ASP.NET Core, Web API, MVC, WCF, EF Core, Dapper.NET, microservices</dd>
+      <dt>Frontend</dt><dd>React, TypeScript, Vite, Redux Toolkit, Zustand, Tailwind, Angular, AngularJS, jQuery, Bootstrap</dd>
+      <dt>Data &amp; Cache</dt><dd>PostgreSQL, SQL Server, MySQL, Redis</dd>
+      <dt>Excel &amp; Documents</dt><dd>Office.js add-ins, custom Excel functions, FlexCel, OpenXML, JSONata, PDF/document generation, Crystal Reports</dd>
+      <dt>Auth &amp; Identity</dt><dd>Keycloak, JWT, SSO, multi-tenant role-based access control</dd>
+      <dt>Cloud &amp; DevOps</dt><dd>AWS (ECR), Azure, Kubernetes, Docker, Helm, Flux, GitHub Actions, Jenkins, SonarQube, Trivy</dd>
+      <dt>Observability</dt><dd>NLog, Elastic APM, OpenTelemetry</dd>
+      <dt>Testing</dt><dd>MSTest, xUnit, Moq</dd>
+      <dt>AI &amp; Agents</dt><dd>Coherent Assistant (“coherent-copilot”), MCP gateway design, Claude Code subagent pipelines, OpenCode multi-agent orchestration, prompt engineering for code review and UI/UX audits</dd>
+      <dt>Version Control</dt><dd>Git, TFS</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <div class="edu">
+      <div class="edu-item">
+        <div><strong>M.Sc. IT</strong> — K S School of Business Management, Gujarat University, Ahmedabad</div>
+        <span>March 2013 · 66.78%</span>
+      </div>
+      <div class="edu-item">
+        <div><strong>B.Sc. IT</strong> — K S School of Business Management, Gujarat University, Ahmedabad</div>
+        <span>March 2011 · 69.04%</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="awards">
+    <h2 id="awards">Certifications &amp; Achievements</h2>
+    <ul class="checks">
+      <li>Cleared Exam 98-367: Microsoft Security Fundamentals</li>
+      <li>Event Mentor — Hack IT Competition, TechnoMantra 2013 (K S School of Business Management)</li>
+      <li>Event Mentor — HackBook Competition, TechnoMantra 2012</li>
+      <li>Runner-up Award — Logo Design Competition, TechnoMantra 2011</li>
+      <li>Team Member Award — Process Excellence Project 2013–14 (OSE), Synoverge Technologies Pvt. Ltd.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© <span id="year">2026</span> Parth Mistry</span>
+    <button class="print-btn" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </footer>
+</div>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
