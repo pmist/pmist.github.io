@@ -36,7 +36,7 @@ Senior Software Engineer with 13+ years of experience building scalable enterpri
 
 ---
 
-### Apttus Software Pvt. Ltd. — Software Engineer
+### Apttus Software Pvt. Ltd. (Conga) — Software Engineer
 **Oct 2017 – Nov 2019**
 
 **Contract Life Cycle Management (CLM)** — cloud-based CLM product for mid-office teams: document generation, collaborative review, e-signature, clause obligation and risk profiling, and intelligent document import with KIRA, built on the Apttus Intelligent Cloud. Individual contributor backend developer owning analysis, development and unit testing of user stories in an Agile team.
