@@ -65,6 +65,20 @@
     .project { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 10px; margin: 12px 0 14px; }
     .project h4 { margin: 0 0 4px; font-size: 15.5px; font-weight: 750; }
     .project .sub { color: var(--muted); font-size: 13.5px; margin: 0 0 10px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0 4px; }
+    .project-grid .project { position: relative; display: flex; flex-direction: column; margin: 0; padding: 14px 16px 13px; transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+    .project-grid .project::before { content: attr(data-index); position: absolute; top: 14px; right: 15px; font-size: 11px; font-weight: 800; letter-spacing: .08em; color: #c3d0d4; }
+    .project-grid .project:hover { border-color: rgba(15,76,92,.4); box-shadow: 0 8px 20px -14px rgba(15,76,92,.55); transform: translateY(-2px); }
+    .project-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 0 0 6px; padding-right: 28px; }
+    .project-top h4 { margin: 0; line-height: 1.3; }
+    .project-top .tag { margin-left: 0; }
+    .project-grid .project p { color: var(--muted); font-size: 13.5px; margin: 0 0 11px; }
+    .tech-chips { display: flex; flex-wrap: wrap; gap: 5px; list-style: none; padding: 0; margin: auto 0 0; }
+    .tech-chips li { font-size: 11px; font-weight: 600; color: var(--ink); background: #f1f4f4; border: 1px solid var(--line); border-radius: 5px; padding: 2px 6px; margin: 0; line-height: 1.45; }
+    @media (prefers-reduced-motion: reduce) {
+      .project-grid .project { transition: none; }
+      .project-grid .project:hover { transform: none; }
+    }
     ul { margin: 0 0 10px; padding-left: 19px; }
     li { margin-bottom: 6px; }
     li::marker { color: var(--accent); }
@@ -110,7 +124,9 @@
       .skills dd { padding-top: 2px; }
       .job { padding-left: 18px; }
       .project { padding: 14px 14px 8px; }
+      .project-grid { grid-template-columns: 1fr; }
       .tag { display: inline-block; margin: 4px 6px 0 0; }
+      .project-top .tag { margin-top: 0; }
     }
     @media print {
       body { background: #fff; font-size: 10.5pt; line-height: 1.45; color: #000; }
@@ -118,6 +134,11 @@
       a { color: inherit; border-bottom: 0; }
       .print-btn { display: none; }
       .project { break-inside: avoid; border-color: #ccc; padding: 10px 12px 6px; }
+      .project-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .project-grid .project { padding: 9px 10px 8px; }
+      .project-grid .project:hover { transform: none; box-shadow: none; }
+      .project-grid .project p { font-size: 9.5pt; margin-bottom: 7px; }
+      .tech-chips li { font-size: 8pt; padding: 1px 4px; background: transparent; }
       .job { break-inside: avoid; margin-bottom: 18px; }
       section { margin-bottom: 20px; }
       h2 { margin-bottom: 10px; }
@@ -254,14 +275,73 @@
         <span class="dates">Apr 2013 – Jul 2015</span>
       </div>
       <p class="role-line">Software Engineer · Ahmedabad</p>
-      <ul>
-        <li><span class="mini-label">FactorPrep (Jan – Jul 2015):</span> web-based athlete exercise and assessment program with scheduling, team, and athlete management; improved application performance and guided remote team members on efficient coding. <span class="stack">ASP.NET, C#, jQuery, SQL Server 2008, Bootstrap, WCF, Enterprise Library.</span></li>
-        <li><span class="mini-label">iForms (Sep 2014 – Jan 2015):</span> cloud-based form builder to create, preview, publish, and share drag-and-drop forms with template support. <span class="stack">ASP.NET, C#, MVC, jQuery, SQL Server 2008, Crystal Reports, Bootstrap, WCF, Azure.</span></li>
-        <li><span class="mini-label">Sample Architecture (Jun – Sep 2014):</span> reusable base architecture with a pluggable library — Windows Task Scheduler, OpenXML Excel reader/writer, caching, authentication/authorization, exception handling, and localization. <span class="stack">ASP.NET, C#, MVC 4, SQL Server 2008, Crystal Reports, WCF, AppFabric Cache.</span></li>
-        <li><span class="mini-label">OSE – One Service Estimator (Apr – May 2014):</span> estimation tool for resource and effort required to upgrade legacy systems, with an Excel Task Pane application and modular WCF/Web API architecture with caching. <span class="stack">ASP.NET, C#, MVC 4, jQuery, Knockout.js, SQL Server 2008, SSRS, Web API, WCF, Entity Framework, AutoMapper, MEF.</span></li>
-        <li><span class="mini-label">ELEAP – Extended Lean Energy Acceleration Platform (Feb – Apr 2014):</span> energy-consumption analytics tool with Excel uploads, dynamic reports, Highcharts dashboards, and Google Maps visualisations. <span class="stack">ASP.NET, C#, MVC 4, jQuery, SQL Server 2008, Crystal Reports, Bootstrap, WCF, Highcharts, Google Maps API.</span></li>
-        <li><span class="mini-label">PSC Assistant – Professional Service Contract Assistant (Apr 2013 – Jan 2014):</span> financial application for estimating resources and effort on service-oriented contracts, integrated with Salesforce CRM, with multi-language support, custom workflows, and Crystal Reports. <span class="stack">ASP.NET 4.5, C#, MVC 4, jQuery, SQL Server 2008, Crystal Reports, Bootstrap, WCF, Salesforce.</span></li>
-      </ul>
+      <div class="project-grid">
+        <div class="project" data-index="01">
+          <div class="project-top">
+            <h4>FactorPrep</h4>
+            <span class="tag">Jan – Jul 2015</span>
+          </div>
+          <p>Web-based athlete exercise and assessment program with day-to-day physical and assessment tracking, session scheduling, and team and athlete management. Improved application performance and guided remote team members on efficient coding.</p>
+          <ul class="tech-chips" aria-label="Tech stack">
+            <li>ASP.NET</li><li>C#</li><li>jQuery</li><li>SQL Server 2008</li><li>Bootstrap</li><li>WCF</li><li>Enterprise Library</li>
+          </ul>
+        </div>
+
+        <div class="project" data-index="02">
+          <div class="project-top">
+            <h4>iForms</h4>
+            <span class="tag">Sep 2014 – Jan 2015</span>
+          </div>
+          <p>Cloud-based form builder to create, preview, publish, and share drag-and-drop forms without coding, with template support for faster form creation.</p>
+          <ul class="tech-chips" aria-label="Tech stack">
+            <li>ASP.NET</li><li>C#</li><li>MVC</li><li>jQuery</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>Bootstrap</li><li>WCF</li><li>Azure</li>
+          </ul>
+        </div>
+
+        <div class="project" data-index="03">
+          <div class="project-top">
+            <h4>Sample Architecture</h4>
+            <span class="tag">Jun – Sep 2014</span>
+          </div>
+          <p>Reusable base architecture with a pluggable component library — Windows Task Scheduler, OpenXML Excel reader/writer, caching, authentication/authorization, exception handling, and localization.</p>
+          <ul class="tech-chips" aria-label="Tech stack">
+            <li>ASP.NET</li><li>C#</li><li>MVC 4</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>WCF</li><li>AppFabric Cache</li>
+          </ul>
+        </div>
+
+        <div class="project" data-index="04">
+          <div class="project-top">
+            <h4>OSE – One Service Estimator</h4>
+            <span class="tag">Apr – May 2014</span>
+          </div>
+          <p>Estimation tool for the resource and effort required to upgrade legacy systems to new technologies, with an Excel Task Pane application and a modular WCF/Web API architecture with caching.</p>
+          <ul class="tech-chips" aria-label="Tech stack">
+            <li>ASP.NET</li><li>C#</li><li>MVC 4</li><li>Knockout.js</li><li>SQL Server 2008</li><li>SSRS</li><li>Web API</li><li>WCF</li><li>Entity Framework</li><li>AutoMapper</li><li>MEF</li>
+          </ul>
+        </div>
+
+        <div class="project" data-index="05">
+          <div class="project-top">
+            <h4>ELEAP – Extended Lean Energy Acceleration Platform</h4>
+            <span class="tag">Feb – Apr 2014</span>
+          </div>
+          <p>Energy-consumption analytics tool with Excel uploads, user-defined requests, dynamic reports, Highcharts dashboards, and Google Maps visualisations.</p>
+          <ul class="tech-chips" aria-label="Tech stack">
+            <li>ASP.NET</li><li>C#</li><li>MVC 4</li><li>jQuery</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>Bootstrap</li><li>WCF</li><li>Highcharts</li><li>Google Maps API</li>
+          </ul>
+        </div>
+
+        <div class="project" data-index="06">
+          <div class="project-top">
+            <h4>PSC Assistant – Professional Service Contract Assistant</h4>
+            <span class="tag">Apr 2013 – Jan 2014</span>
+          </div>
+          <p>Financial application for estimating the resources and effort on service-oriented contracts, integrated with Salesforce CRM, with multi-language support, country-specific workflows, and highly customised reports.</p>
+          <ul class="tech-chips" aria-label="Tech stack">
+            <li>ASP.NET 4.5</li><li>C#</li><li>MVC 4</li><li>jQuery</li><li>SQL Server 2008</li><li>Crystal Reports</li><li>Bootstrap</li><li>WCF</li><li>Salesforce</li>
+          </ul>
+        </div>
+      </div>
     </article>
   </section>
 
