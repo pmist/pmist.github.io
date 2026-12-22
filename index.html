@@ -448,12 +448,11 @@
                 <h4>Coherent Spark Engine — Excel-to-Service Calculation Engine</h4>
                 <p class="proj-role">Turns Excel workbooks into versioned services that run through REST APIs</p>
                 <ul>
-                  <li>Tech stack: C# / .NET 10, ASP.NET Core Web API, EF Core on SQL Server or PostgreSQL, Redis cache, Keycloak/JWT auth; FlexCel and OpenXML for Excel files; NLog, Elastic APM and OpenTelemetry for logging and monitoring.</li>
                   <li>Architecture: layered solution (Client API → Manager → Repository/Storage) with pluggable execution processors (JsSheet, ScriptService, Template, Type3) plus background and testbed jobs.</li>
                   <li>Core features: Excel upload and validation, single and batch execution, versioning and releases, execution history and logs, import/export and generated OpenAPI docs; supporting features include testbeds, permissioned file/folder management, JSONata transforms, PDF/document generation and usage analytics.</li>
                   <li>Delivery: Docker image (Red Hat UBI 9) built by GitHub Actions with Trivy and Sonar scans, pushed to AWS ECR and deployed to Kubernetes via Helm; tests use MSTest, xUnit and Moq.</li>
                 </ul>
-                <p class="stack-line"><strong>Stack:</strong> .NET 10 · ASP.NET Core · EF Core · SQL Server / PostgreSQL · Redis · Keycloak · FlexCel · OpenXML · AWS · Kubernetes · Helm · GitHub Actions · OpenTelemetry</p>
+                <p class="stack-line"><strong>Stack:</strong> .NET 10 · C# · ASP.NET Core Web API · EF Core · SQL Server / PostgreSQL · Redis · Keycloak / JWT · FlexCel · OpenXML · NLog · Elastic APM · OpenTelemetry</p>
               </div>
             </div>
           </article>
