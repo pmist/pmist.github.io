@@ -9,7 +9,7 @@ Email: parthjmistry@gmail.com | Phone: +91 9722036003, +91 9723194044 | LinkedIn
 
 Software Consultant with 13+ years of experience designing, building, and scaling enterprise .NET applications across fintech, contract lifecycle management (CLM), insurance, healthcare, and internet marketing domains. Currently at Coherent, working on **Coherent IQ** — an enterprise workflow and controls platform for financial services — and the **Coherent Spark Engine**, which turns Excel workbooks into versioned services exposed as REST APIs.
 
-Deep hands-on expertise in .NET 10 / C#, ASP.NET Core, EF Core, PostgreSQL, SQL Server, Redis, React, TypeScript, and cloud-native delivery on AWS with Kubernetes. Experienced in AI-assisted and agentic engineering: builds and operates multi-agent delivery pipelines (Claude Code subagents, OpenCode orchestration) spanning requirements analysis, planning, implementation, code/security review, testing, and QA handoff. Hands-on with ChatGPT, Claude, Cursor, Devin, and OpenCode since the early days of ChatGPT.
+Deep hands-on expertise in .NET 10 / C#, ASP.NET Core, EF Core, PostgreSQL, SQL Server, Redis, React, TypeScript, and cloud-native delivery on AWS with Kubernetes. Experienced in AI-assisted and agentic engineering: builds and operates multi-agent delivery pipelines (Claude Code subagents and orchestration) spanning requirements analysis, planning, implementation, code/security review, testing, and QA handoff. Hands-on with ChatGPT, Claude (including Claude Code), Cursor, and Devin since the early days of ChatGPT.
 
 ---
 
@@ -39,11 +39,11 @@ Deep hands-on expertise in .NET 10 / C#, ASP.NET Core, EF Core, PostgreSQL, SQL 
 
 ## AI Experience
 
-- **Multi-agent delivery orchestration (OpenCode):** built a multi-agent orchestration setup used across multiple repositories, with role-specialised agents for requirements, planning, backend/frontend implementation, code review, testing, documentation, and DevOps. Includes gated phases, checkpoints, retry limits, feature queues, and progress tracking.
+- **Multi-agent delivery orchestration (Claude):** built a multi-agent orchestration setup used across multiple repositories, with role-specialised agents for requirements, planning, backend/frontend implementation, code review, testing, documentation, and DevOps. Includes gated phases, checkpoints, retry limits, feature queues, and progress tracking.
 - **Agentic SDLC workflow ("SaaS Factory"):** designed a 21-step AI-agent workflow index covering discovery and requirements, UI/UX design, technical planning, test generation, backend/frontend execution, review, security/database/performance/UX audits, remediation, regression, documentation, and release readiness — with explicit gates, severity rules, and evidence requirements.
 - **Prompt engineering for engineering quality:** authored a reusable prompt library for staff-level .NET backend and React/Next.js frontend code reviews, UI/UX audits, data-validation checklists, and design-quality standards.
 - **AI product design (warehouse operations):** authored an AI feature roadmap for a warehouse management platform, covering pick-route optimisation, pick-exception intelligence, smart slotting, cycle-count targeting, inventory "truth score", replenishment recommendations, oversell risk guard, natural-language operational queries, embedded AI summaries, and generative listing assistance.
-- **AI tooling:** hands-on experience with ChatGPT, Claude, Cursor, Devin, OpenCode, Claude Code subagent pipelines, and MCP-based agent integrations.
+- **AI tooling:** hands-on experience with ChatGPT, Claude, Claude Code subagent pipelines, Cursor, Devin, and MCP-based agent integrations.
 
 ---
 
@@ -103,7 +103,7 @@ Stack: ASP.NET, C#, AngularJS, SQL Server 2012, MVC, Bootstrap, Web API, Dapper.
 | Cloud & DevOps | AWS (ECR), Azure, Kubernetes, Docker, Helm, Flux, GitHub Actions, Jenkins, SonarQube, Trivy |
 | Observability | NLog, Elastic APM, OpenTelemetry |
 | Testing | MSTest, xUnit, Moq |
-| AI & Agents | Coherent Assistant ("coherent-copilot"), MCP gateway design, Claude Code subagent pipelines, OpenCode multi-agent orchestration, prompt engineering for code review and UI/UX audits |
+| AI & Agents | Coherent Assistant ("coherent-copilot"), MCP gateway design, Claude Code subagent pipelines, Claude multi-agent orchestration, prompt engineering for code review and UI/UX audits |
 | Version Control | Git, TFS |
 
 ---
